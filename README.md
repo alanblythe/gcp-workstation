@@ -1,5 +1,10 @@
 # GCP Workstation Infrastructure
 
+> [!IMPORTANT]
+> Accurate as of 12/1/2026.
+>
+> **Disclaimer:** I work for Google, but this is a personal open-source repository licensed under [Apache-2.0](LICENSE). This is not an officially supported Google product, and it is provided as-is without warranty.
+
 Terraform manifests and automation scripts to provision a secure, private development workstation on Google Cloud Platform.
 
 ---
